@@ -589,7 +589,7 @@ client reconnects after an unexpected disconnection from the server.
 Security Options
 ----------------
 
-This section discusses options that affect the securty of your server.
+This section discusses options that affect the security of your server.
 
 Cross-Origin Controls
 ~~~~~~~~~~~~~~~~~~~~~
